@@ -15,6 +15,10 @@ The app stores your provider configuration, playlist and programme-guide cache, 
 - **TMDB (public 0.9.26).** The current public build uses TMDB for discovery, title lookup, descriptions and artwork instead of Trakt. Those lookups can transmit titles, media identifiers and standard network information to TMDB, and the app caches results locally. See [TMDB’s privacy policy](https://www.themoviedb.org/privacy-policy).
 - **GitHub.** The app contacts GitHub to check for and download available updates. GitHub hosts the public documentation and download repository; visiting it or requesting an update is subject to [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
+## Retention and deletion
+
+The local playlist configuration, settings, favourites and progress stay on your device until you remove them or clear app data. Trakt chart data is normally refreshed daily, title details and mappings after seven days, and known translations after 30 days when needed. These are refresh intervals, not guaranteed deletion dates: a cached response may be reused when the network is unavailable, and cached files are replaced or removed as storage limits are reached. To remove cached responses and artwork without intentionally resetting saved preferences, use **Clear cache** for MKinho Player in your device’s application settings, not **Clear data**. This may require the playlist to load again. There is no Trakt user account connection to unlink. To stop further Trakt requests from a Trakt build, stop using that build. The device does not send local or provider data to a project-operated backend for deletion.
+
 ## Contact
 
 The project’s public maintainer account is [Malakinho](https://github.com/Malakinho). For a privacy question, use the [project contact page on GitHub](https://github.com/Malakinho/mkinho-player-download/issues/new) to request a private reply. Do not post passwords, playlist links, viewing history or other personal information in a public issue.
